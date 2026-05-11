@@ -1,0 +1,33 @@
+Markdown language for readme file:
+
+README.md Meaning
+README → Information about project
+.md → Markdown file
+
+README.md only understands Markdown.
+Markdown is a simple text formatting language used to create nicely formatted documents using plain text.
+
+1. Basic Markdown Syntax:
+          # Big Heading
+          ## Medium Heading
+          ### Small Heading
+2. Bold Text:
+           **Bold Text**
+3. Italic Text:
+     *Italic Text*
+4. Bullet Points:
+       - Apple
+       - Mango
+       - Orange
+5. Number List:
+     1. Step One
+     2. Step Two
+     3. Step Three
+6. Line Separator:
+     ---
+7. Code Block:
+     ```java
+System.out.println("Hello");
+```
+
+
